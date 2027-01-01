@@ -19,7 +19,7 @@ Open http://127.0.0.1:8000 .  Demo logins: `admin/Admin@123`, `engineer/Engineer
 
 No Docker? Set `DB_ENGINE=sqlite` for a quick local test (the brief wants Postgres/MySQL for submission).
 After changing embedding settings run `python manage.py reindex`.
-
+  
 ## Architecture
 
 ```
